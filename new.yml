@@ -1,0 +1,20 @@
+---
+- name: install database
+  hosts: servera.lab.example.com
+  tasks:
+  - name: install mysql-server
+    ansible.builtin.dnf:
+      name: mysql-server
+      state: present
+  - name: start & enable the package
+    ansible.builtin.service:
+      name: mysqld
+      state: started
+      enabled: yes
+- name: create & maintain user 
+  hosts: all
+  tasks:
+  - name: create user redhat
+    ansible.builtin.user:
+      name: redhat
+      state: present

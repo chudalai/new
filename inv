@@ -1,0 +1,7 @@
+servera.lab.example.com
+
+[dev]
+serverb.lab.example.com
+serverc.lab.example.com
+[test]
+serverd.lab.example.com
